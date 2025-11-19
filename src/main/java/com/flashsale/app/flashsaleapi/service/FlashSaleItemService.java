@@ -33,7 +33,7 @@ public class FlashSaleItemService {
     public List<FlashSaleItemsResponseDto> getItemsByFlashSale(Long flashSaleId) throws FlashSaleNotFoundException {
         flashSaleService.checkIfFlashSaleExists(flashSaleId);
 
-        return itemRepository.findAllByFlashSaleId(flashSaleId).stream()
+        return itemRepository.findByFlashSale_Id(flashSaleId).stream()
                 .map(itemMapper::toDto)
                 .collect(Collectors.toList());
     }

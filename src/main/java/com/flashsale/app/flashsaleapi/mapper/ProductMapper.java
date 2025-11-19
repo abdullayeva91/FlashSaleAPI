@@ -5,7 +5,7 @@ import com.flashsale.app.flashsaleapi.dto.ProductResponseDto;
 import com.flashsale.app.flashsaleapi.model.Product;
 import org.mapstruct.Mapper;
 
-@Mapper
+@Mapper(componentModel = "spring")
 public interface ProductMapper {
 
 

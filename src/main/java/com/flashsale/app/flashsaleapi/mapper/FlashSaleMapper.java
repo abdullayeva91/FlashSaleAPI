@@ -5,7 +5,7 @@ import com.flashsale.app.flashsaleapi.dto.FlashSaleResponseDto;
 import com.flashsale.app.flashsaleapi.model.FlashSale;
 import org.mapstruct.Mapper;
 
-@Mapper
+@Mapper(componentModel = "spring")
 public interface FlashSaleMapper {
 
     FlashSale toEntity(FlashSaleRequestDto flashSaleDto);

@@ -41,7 +41,7 @@ public class OrderService {
 
     public List<OrderResponseDto> getOrdersByUser(Long userId) throws UserNotFoundException {
         userService.checkIfUserExists(userId);
-        return orderRepository.findByUserId(userId).stream()
+        return orderRepository.findByUser_Id(userId).stream()
                 .map(orderMapper::toDto)
                 .collect(Collectors.toList());
     }
